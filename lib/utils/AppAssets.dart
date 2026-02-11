@@ -1,0 +1,19 @@
+abstract class AppAssets{
+  static String path="assets/images/";
+  static String eventlySplash="${path}Evently_splash.png";
+  static String eventlySplashLogo="${path}evently_Logo.png";
+  static String onboarding="${path}onboarding.png";
+  static String onboarding1="${path}onboarding1.png";
+  static String onboarding2="${path}onboarding2.png";
+  static String onboarding3="${path}onboarding3.png";
+  static String eventlySplashLogoDark="${path}LogoDark.png";
+  static String eventlySplashDark="${path}evently_splash_Dark.png";
+  static String onboardingDark="${path}onboardingDark.png";
+  static String onboardingDark1="${path}onboardingDark1.png";
+  static String onboardingDark2="${path}onboardingDark2.png";
+  static String onboardingDark3="${path}onboardingDark3.png";
+  static String sportLight="${path}sportLight.png";
+  static String sportDark="${path}sportDark.png";
+  static String bookClubLight="${path}bookClubLight.png";
+  static String bookClubDark="${path}bookClubDark.png";
+}
